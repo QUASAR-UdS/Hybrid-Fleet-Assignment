@@ -1,0 +1,13 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
