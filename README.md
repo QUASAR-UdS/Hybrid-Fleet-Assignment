@@ -10,6 +10,8 @@ Everything is emulated locally. No quantum hardware or cloud account is needed.
 
 It follows Perron, Bérubé-Lauzière & Drouin-Touchette, *Leveraging analog neutral-atom quantum computers for diversified pricing in hybrid column-generation frameworks*, Phys. Rev. A **113**, 022617 (2026).
 
+Careful: This tutorial has been written entirely by Claude Code, and should be treated as an experiment. As far as I can tell, everything from the paper is correctly implemented, but errors and confusions could still slip in.
+
 ## Setup
 
 You need **Python 3.12 or 3.13** (tested with 3.13). Check with `python3 --version`.
